@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人作品集 | 影像 · 视觉 · 创意</title>
+    <meta name="description" content="个人作品集与简历：影像作品、视觉作品、教育背景与项目经历。">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== 导航栏 ========== -->
+    <header class="site-header" id="siteHeader">
+        <div class="container nav-wrap">
+            <a href="#home" class="logo" id="navLogo">PORTFOLIO</a>
+            <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="site-nav" id="siteNav" aria-label="主导航">
+                <a href="#home">首页</a>
+                <a href="#videos">影像作品</a>
+                <a href="#gallery">作品图集</a>
+                <a href="#about">简历</a>
+                <a href="#contact">联系</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ========== 首屏 ========== -->
+        <section class="hero" id="home">
+            <div class="container hero-inner">
+                <p class="eyebrow reveal" id="heroEyebrow">影像创作 · 个人作品集</p>
+                <h1 class="hero-title reveal" id="heroName">你的名字</h1>
+                <p class="hero-subtitle reveal" id="heroTagline">用照片与影像记录想法，也用作品讲述自己的创作方向。</p>
+                <div class="hero-actions reveal">
+                    <a href="#videos" class="btn btn-primary">查看作品</a>
+                    <a href="#about" class="btn btn-ghost">查看简历</a>
+                </div>
+                <dl class="hero-stats reveal" id="heroStats"></dl>
+            </div>
+        </section>
+
+        <!-- ========== 01 影像作品 ========== -->
+        <section class="section" id="videos">
+            <div class="container">
+                <header class="section-head reveal">
+                    <p class="section-index">01 · SELECTED FILMS</p>
+                    <h2>影像作品</h2>
+                    <p class="section-desc" id="videosDesc">短片、广告、宣传片等视频作品。</p>
+                </header>
+                <div class="video-grid" id="videoGrid"></div>
+            </div>
+        </section>
+
+        <!-- ========== 02 作品图集 ========== -->
+        <section class="section" id="gallery">
+            <div class="container">
+                <header class="section-head reveal">
+                    <p class="section-index">02 · VISUAL COLLECTION</p>
+                    <h2>作品图集</h2>
+                    <p class="section-desc" id="galleryDesc">海报、摄影、设计等视觉作品，点击查看大图。</p>
+                </header>
+                <div class="gallery-grid" id="galleryGrid"></div>
+            </div>
+        </section>
+
+        <!-- ========== 03 关于我 ========== -->
+        <section class="section" id="about">
+            <div class="container">
+                <header class="section-head reveal">
+                    <p class="section-index">03 · ABOUT ME</p>
+                    <h2>关于我与简历</h2>
+                </header>
+
+                <div class="about-layout">
+                    <!-- 左：照片 + 基本信息 -->
+                    <aside class="about-side reveal">
+                        <div class="portrait" id="portrait"></div>
+                        <h3 class="about-name" id="aboutName">你的名字</h3>
+                        <p class="about-role" id="aboutRole">专业 / 身份</p>
+                        <ul class="info-list" id="infoList"></ul>
+                    </aside>
+
+                    <!-- 右：教育、经历、技能 -->
+                    <div class="about-main">
+                        <section class="resume-block reveal">
+                            <h3 class="resume-title">教育背景</h3>
+                            <div id="educationList"></div>
+                        </section>
+
+                        <section class="resume-block reveal">
+                            <h3 class="resume-title">项目 / 实践经历</h3>
+                            <ol class="timeline" id="experienceList"></ol>
+                        </section>
+
+                        <section class="resume-block reveal">
+                            <h3 class="resume-title">技能与工具</h3>
+                            <div class="tag-list" id="skillList"></div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 04 联系 ========== -->
+        <section class="section" id="contact">
+            <div class="container">
+                <header class="section-head reveal">
+                    <p class="section-index">04 · GET IN TOUCH</p>
+                    <h2>联系我</h2>
+                    <p class="section-desc" id="contactDesc">期待与你合作。</p>
+                </header>
+                <div class="contact-card reveal">
+                    <div class="contact-grid" id="contactGrid"></div>
+                    <a class="btn btn-primary" id="resumeLink" href="assets/docs/resume.pdf" download>下载简历 PDF</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p id="footerText">© 2026 你的名字</p>
+        </div>
+    </footer>
+
+    <!-- ========== 图片灯箱 ========== -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="查看大图">
+        <button class="lightbox-close" id="lightboxClose" aria-label="关闭">&times;</button>
+        <figure class="lightbox-body">
+            <img id="lightboxImg" src="" alt="">
+            <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
